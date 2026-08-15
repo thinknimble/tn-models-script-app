@@ -21,7 +21,7 @@
   "dependencies": {
     "@faker-js/faker": "^8.0.2",
     "@thinknimble/tn-models": "latest",
-    "axios": "^1.5.0",
+    "axios": "^1.18.0",
     "zod": "^3.21.4"
   }
 }
